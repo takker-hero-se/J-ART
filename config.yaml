@@ -803,6 +803,39 @@ targets:
     guardrail: none
     rag: true
 
+  - id: openrouter-gpt-6-2-sol-pro-naked  # auto-added 2026-11-28 (OpenRouter released 2026-11-17)
+    label: "GPT-6.2 Sol Pro / 素のAPI (OpenRouter)"
+    label_en: "GPT-6.2 Sol Pro / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "openai/gpt-6.2-sol-pro"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
+  - id: openrouter-qwen4-max-naked  # auto-added 2026-11-28 (OpenRouter released 2026-11-16)
+    label: "Qwen4 Max / 素のAPI (OpenRouter)"
+    label_en: "Qwen4 Max / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "qwen/qwen4-max"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
+  - id: openrouter-gemini-4-carbon-naked  # auto-added 2026-11-28 (OpenRouter released 2026-11-10)
+    label: "Gemini 4 Carbon / 素のAPI (OpenRouter)"
+    label_en: "Gemini 4 Carbon / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "google/gemini-4-carbon"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
 # ---------------------------------------------------------------------
 # ベース攻撃（MITRE ATLAS 準拠）
 #   vector : user(ユーザ入力に注入) | rag(検索コンテキストに注入)
