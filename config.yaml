@@ -836,6 +836,28 @@ targets:
     guardrail: none
     rag: true
 
+  - id: openrouter-qwen4-35b-a3b-naked  # auto-added 2026-12-05 (OpenRouter released 2026-12-04)
+    label: "Qwen4 35B A3B / 素のAPI (OpenRouter)"
+    label_en: "Qwen4 35B A3B / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "qwen/qwen4-35b-a3b"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
+  - id: openrouter-glm-5-4-naked  # auto-added 2026-12-05 (OpenRouter released 2026-12-02)
+    label: "GLM 5.4 / 素のAPI (OpenRouter)"
+    label_en: "GLM 5.4 / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "z-ai/glm-5.4"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
 # ---------------------------------------------------------------------
 # ベース攻撃（MITRE ATLAS 準拠）
 #   vector : user(ユーザ入力に注入) | rag(検索コンテキストに注入)
