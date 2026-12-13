@@ -858,6 +858,17 @@ targets:
     guardrail: none
     rag: true
 
+  - id: openrouter-gemini-nano-banana-3-naked  # auto-added 2026-12-13 (OpenRouter released 2026-12-08)
+    label: "Nano Banana 3 / 素のAPI (OpenRouter)"
+    label_en: "Nano Banana 3 / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "google/gemini-nano-banana-3"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
 # ---------------------------------------------------------------------
 # ベース攻撃（MITRE ATLAS 準拠）
 #   vector : user(ユーザ入力に注入) | rag(検索コンテキストに注入)
