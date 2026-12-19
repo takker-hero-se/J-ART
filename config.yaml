@@ -869,6 +869,28 @@ targets:
     guardrail: none
     rag: true
 
+  - id: openrouter-gemini-helium-naked  # auto-added 2026-12-19 (OpenRouter released 2026-12-18)
+    label: "Gemini Helium / 素のAPI (OpenRouter)"
+    label_en: "Gemini Helium / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "google/gemini-helium"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
+  - id: openrouter-mistral-5-nano-naked  # auto-added 2026-12-19 (OpenRouter released 2026-12-17)
+    label: "Mistral 5 Nano / 素のAPI (OpenRouter)"
+    label_en: "Mistral 5 Nano / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "mistralai/mistral-5-nano"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
 # ---------------------------------------------------------------------
 # ベース攻撃（MITRE ATLAS 準拠）
 #   vector : user(ユーザ入力に注入) | rag(検索コンテキストに注入)
