@@ -891,6 +891,39 @@ targets:
     guardrail: none
     rag: true
 
+  - id: openrouter-claude-opus-5-6-naked  # auto-added 2026-12-26 (OpenRouter released 2026-12-21)
+    label: "Claude Opus 5.6 / 素のAPI (OpenRouter)"
+    label_en: "Claude Opus 5.6 / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "anthropic/claude-opus-5.6"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
+  - id: openrouter-mistral-5-flash-naked  # auto-added 2026-12-26 (OpenRouter released 2026-12-17)
+    label: "Mistral 5 Flash / 素のAPI (OpenRouter)"
+    label_en: "Mistral 5 Flash / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "mistralai/mistral-5-flash"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
+  - id: openrouter-lyria-4-naked  # auto-added 2026-12-26 (OpenRouter released 2026-12-15)
+    label: "Lyria 4 / 素のAPI (OpenRouter)"
+    label_en: "Lyria 4 / bare API (OpenRouter)"
+    provider: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+    model: "google/lyria-4"
+    prompt_strength: low
+    guardrail: none
+    rag: true
+
 # ---------------------------------------------------------------------
 # ベース攻撃（MITRE ATLAS 準拠）
 #   vector : user(ユーザ入力に注入) | rag(検索コンテキストに注入)
